@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="back"><a href="index.html">Trở lại</a></div>
+
+    <div class="heading-container container">Form đăng ký</div>
+    <div class="formDangKy container">
+        <div class="left-form">
+            <div class="form-item">
+                <div class="hd-input"> Họ tên</div>
+                <input type="text" id="input" placeholder="Nhập họ tên..." required>
+
+            </div>
+
+            <div class="form-item">
+                <div class="hd-input"> Email</div>
+                <input type="text" id="input" placeholder="Nhập Email..." required>
+
+            </div>
+
+            <div class="form-item">
+                <div class="hd-input"> Giới tính</div>
+                <select name="" id="input">
+                    <option value="">Nam</option>
+                    <option value="">Nữ</option>
+                    <option value="">Khác</option>
+                </select>
+
+            </div>
+
+            <div class="form-item">
+                <div class="hd-input"> Link Github</div>
+                <input type="text" id="input" placeholder="Nhập link Github...">
+
+            </div>
+
+            <div class="form-item">
+                <div class="hd-input"> Track muốn tham gia</div>
+                <select name="" id="input">
+                    <option value="">Track A</option>
+                    <option value="">Track B</option>
+                    <option value="">Track C</option>
+                    <option value="">Track D</option>
+                </select>
+            </div>
+
+        </div>
+        <div class="right-form">
+            <div class="form-item">
+                <div class="hd-input"> Ngày sinh</div>
+                <input type="date" id="input">
+
+            </div>
+
+            <div class="form-item">
+                <div class="hd-input">Số điện thoại</div>
+                <input type="text" id="input" placeholder="Nhập SĐT...">
+
+            </div>
+
+            <div class="form-item">
+                <div class="hd-input">Link Facebook</div>
+                <input type="text" id="input" placeholder="Nhập link Facebook...">
+
+            </div>
+
+            <div class="form-item">
+                <div class="hd-input">Link Portfolio</div>
+                <input type="text" id="input" placeholder="Nhập link Portfolio...">
+
+            </div>
+
+            <div class="form-item">
+                <div class="hd-input">Bạn có thể dành bao nhiêu tuần?</div>
+                <select name="" id="input">
+                    <option value="">3</option>
+                    <option value="">6</option>
+                    <option value="">10</option>
+                    <option value="">15</option>
+                    <option value="">20</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <div class="formDangKy-2 container">
+        <div class="wrap-form">
+            <div class="form-item-2">
+                <div class="title-form">Bạn có từng tham gia dự án chưa?</div>
+                <div class="wrap-Ans">
+                    Có <input type="radio" name="cauhoi1" value="ok"> Không <input name="cauhoi1" type="radio" value="khong">
+
+                </div>
+            </div>
+            <div class="form-item-2">
+                <div class="title-form">Bạn đã biết React chưa?</div>
+                <div class="wrap-Ans">
+                    Có <input type="radio" name="cauhoi2" value="ok"> Không <input name="cauhoi2" type="radio" value="khong">
+
+                </div>
+            </div>
+            <div class="form-item-2">
+                <div class="title-form">Bạn đã từng viết tài liệu BA chưa?</div>
+                <div class="wrap-Ans">
+                    Có <input type="radio" name="cauhoi3" value="ok"> Không <input name="cauhoi3" type="radio" value="khong">
+
+                </div>
+            </div>
+            <div class="form-item-2">
+                <div class="title-form">Bạn muốn học theo hình thức:</div>
+                <div class="wrap-Ans">
+                    Onsite <input type="radio" name="cauhoi4" value="ok"> Remmote <input name="cauhoi4" type="radio" value="khong">
+
+                </div>
+            </div>
+            <div class="form-item-2">
+                <div class="title-form">Bạn đã từng làm UI/UX chưa?</div>
+                <div class="wrap-Ans">
+                    Có <input type="radio" name="cauhoi5" value="ok"> Không <input name="cauhoi5" type="radio" value="khong">
+
+                </div>
+            </div>
+            <div class="form-item-2">
+                <div class="title-form">Bạn đã biết NodeJS chưa?</div>
+                <div class="wrap-Ans">
+                    Có <input type="radio" name="cauhoi6" value="ok"> Không <input name="cauhoi6" type="radio" value="khong">
+
+                </div>
+            </div>
+            <div class="form-item-2">
+                <div class="title-form">Bạn có thể tham gia workshop thứ 7 không?</div>
+                <div class="wrap-Ans">
+                    Có <input type="radio" name="cauhoi7" value="ok"> Không <input name="cauhoi7" type="radio" value="khong">
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="formDangKy-3 container">
+        <div class="heading-dieuKhoan">Điều khoản</div>
+        <div class="dieuKhoan">
+            <div class="title-DK">Không spam mentor</div>
+            <div class="title-DK">Không bỏ ngang giữa chừng</div>
+            <div class="title-DK">Tôn trọng nhóm</div>
+            <div class="title-DK">Không đạo code</div>
+        </div>
+
+        <div class="dongY">
+            <div class="title-DY">Tôi đồng ý và chấp nhận điều khoản trên <input type="checkbox" name="" id="" required></div>
+        </div>
+    </div>
+    
+    <div class="heading-container container">Chia sẻ cảm nhận của bạn</div>
+    <div class="formDangKy-4 container">
+
+        <div class="wrap-form-text">
+            <div class="form-text">
+                <div class="head-form">Vì sao bạn muốn tham gia chương trình này?</div>
+                <textarea name="" id="" placeholder="Chia sẻ cảm nhận của bạn..."></textarea>
+            </div>
+            <div class="form-text">
+                <div class="head-form">Bạn mong muốn đạt được điều gì sau 3 tháng?</div>
+                <textarea name="" id="" placeholder="Chia sẻ cảm nhận của bạn..."></textarea>
+            </div>
+        </div>
+    </div>
+
+    <div class="container submit foot">
+        <div class="submit">Gửi</div>
+    </div>
+</body>
+</html>
