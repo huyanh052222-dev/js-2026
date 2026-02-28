@@ -15,7 +15,7 @@
     --text-color: #292929;
     --text-color-secondary: #535353;
 
-    --bg-header: #f6f6f6;
+    --bg-header: #fdfdfd;
     --shadow: 0 5px 20px rgba(132, 132, 132, 0.274);
 
     --mw: 1240px;
@@ -1009,4 +1009,235 @@ footer {
 .foot {
     margin-bottom: 120px;
     
+}
+
+.hbg {
+    display: none;
+}
+
+.mobile {
+    display: none;
+}
+
+@media (max-width: 1244px) {
+    :root {
+        --mw: 1000px;
+    }
+
+    .banner-wrap {
+        height: 1320px;
+    }
+    .pos1 {
+        width: 600px;
+        height: 400px;
+        left: 0;
+        right: 0;
+    }
+
+    .pos2 {
+        width: 600px;
+        height: 400px;
+        left: 0;
+        right: 0;
+        top: 430px;
+    }
+
+    .pos3 {
+        width: 600px;
+        height: 400px;  
+        top: 860px;
+        left: 0;
+        right: 0;
+    }
+
+    .pos1 ,.pos2, .pos3 {
+        margin: 0 auto;
+    }
+
+    .track-box, .box-mentor, .cauHoi {
+        width: 490px;
+    }
+
+    .line-LT {
+        left: 280px;
+    }
+    .ball {
+        left: 270px;
+    }
+
+    .form-item {
+        width: 450px;
+    }
+
+    .form-text textarea {
+        width: 440px;
+    }
+}
+
+@media (max-width: 1020px) {
+    :root {
+        --mw: 760px;
+    }
+
+    .banner-wrap {
+        height: 1320px;
+    }
+    .pos1 {
+        width: 600px;
+        height: 400px;
+        left: 0;
+        right: 0;
+    }
+
+    .pos2 {
+        width: 600px;
+        height: 400px;
+        left: 0;
+        right: 0;
+        top: 430px;
+    }
+
+    .pos3 {
+        width: 600px;
+        height: 400px;  
+        top: 860px;
+        left: 0;
+        right: 0;
+    }
+
+    .pos1 ,.pos2, .pos3 {
+        margin: 0 auto;
+    }
+
+    .track-box, .box-mentor, .cauHoi {
+        width: 370px;
+    }
+
+    .line-LT {
+        left: 210px;
+    }
+    .ball {
+        left: 200px;
+    }
+    .form-item {
+        width: 330px;
+    }
+
+    .form-text textarea {
+        width: 300px;
+    }
+
+    .nav,
+    .cta {
+        display: none !important;
+    }
+
+    .hbg {
+        display: block;
+        mask-image: url(./menu-line.svg);
+        width: 30px;
+        height: 30px;
+        background-color: var(--primary-color);
+        cursor: pointer;
+    }
+
+    .mobile {
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 30%;
+        height: 100vh;
+        z-index: 1000;
+        justify-content: center;
+        align-items: start;
+        box-sizing: border-box;
+        padding-top: 40px;
+        background-color: var(--primary-color);
+    }
+
+    .wrap-mob {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        text-align: center;
+    }
+
+    .wrap-mob a {
+        color: white;
+        text-decoration: none;
+        font-size: 16px;
+    }
+
+    .close-btn {
+        color: red;
+        font-size: 18px;
+        cursor: pointer;
+    }
+
+    .active-mob {
+        display: flex;
+    }
+}
+
+@media (max-width: 764px) {
+    :root {
+        --mw: 360px;
+    }
+
+    .banner-wrap {
+        height: 1320px;
+    }
+    .pos1 {
+        width: 340px;
+        height: 400px;
+        left: 0;
+        right: 0;
+    }
+
+    .pos2 {
+        width: 340px;
+        height: 400px;
+        left: 0;
+        right: 0;
+        top: 430px;
+    }
+
+    .pos3 {
+        width: 340px;
+        height: 400px;  
+        top: 860px;
+        left: 0;
+        right: 0;
+    }
+
+    .pos1 ,.pos2, .pos3 {
+        margin: 0 auto;
+    }
+
+    .track-box, .box-mentor, .cauHoi {
+        width: 370px;
+    }
+
+    .line-LT {
+        left: 210px;
+    }
+    .ball {
+        left: 200px;
+    }
+
+    .form-item {
+        width: 290px;
+    }
+
+    .wrap-form-text {
+        flex-direction: column;
+    }
+
+    .formDangKy {
+        flex-direction: column;
+    }
+
+    .dieuKhoan {
+        width: 280px;
+    }
 }

@@ -25,8 +25,21 @@
             </div>
             <a href="dangKy.html" class="cta">Đăng ký ngay</a>
 
+            <div class="hbg" onclick="header()">A</div>
         </div>
     </header>
+
+    <div class="mobile">
+        <div class="wrap-mob">
+            <div class="close-btn" onclick="closeHbg()">close x</div>
+            <div class="line"></div>
+            <a href="#veChungToi" class="item-nav">Về chúng tôi</a>
+            <a href="#tracks" class="item-nav">Các track</a>
+            <a href="#mentor" class="item-nav">Mentor</a>
+            <a href="#loTrinh" class="item-nav">Lộ trình</a>
+
+        </div>
+    </div>
 
     <div class="heroSection container">
         <div class="heading">Hạn đăng ký: 20/02/2026</div>
@@ -382,6 +395,22 @@
 
             FAQ.classList.toggle('active');
             quayTron.classList.toggle('quayTron');
+        }
+        
+        function header() {
+            const hbg = document.querySelector('.mobile');
+
+            hbg.classList.add('active-mob');
+            
+        }
+
+        function closeHbg() {
+            const closeBtn = document.querySelector('.close-btn');
+
+            closeBtn.onclick = () => {
+                const hbg = document.querySelector('.mobile');
+                hbg.classList.remove('active-mob');
+            }
         }
     </script>
 </body>
